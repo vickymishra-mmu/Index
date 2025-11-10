@@ -1,0 +1,102 @@
+[
+    {
+        "intent": "admission|apply|enroll|registration",
+        "answer": "Admissions are open at MM(DU) Mullana for various undergraduate and postgraduate courses. Apply online at https://admission.mmumullana.org"
+    },
+    {
+        "intent": "courses|programs|degree|departments|subjects|branches",
+        "answer": "MM(DU) offers courses like BTech, MTech, MBBS, BDS, Nursing, Pharmacy, Law, Management (MBA/BBA), Sciences, Humanities, Hotel Management, Physiotherapy, and more. Check the official website for the full list: https://www.mmumullana.org"
+    },
+    {
+        "intent": "fee|fees|tuition|payment|cost",
+        "answer": "Fee varies by course at MM(DU). Approximate BTech fee is ₹1,00,000/year, MBBS is ₹12,00,000/year, MBA is ₹1,30,000/year. For exact and latest fee details, refer to https://www.mmumullana.org/admissions/fee-structure/"
+    },
+    {
+        "intent": "deadline|last date|important dates|dates",
+        "answer": "Admission deadlines at MM(DU) vary each year. Check https://admission.mmumullana.org or call 1800-2740-240 for current session closing dates."
+    },
+    {
+        "intent": "contact|support|help|advisor|helpline|phone|email",
+        "answer": "Contact MM(DU) Mullana at 1800-2740-240 (toll free), Email: info@mmumullana.org, Office: MMU Mullana-Ambala, Haryana, 133207."
+    },
+    {
+        "intent": "hostel|accommodation|residence|living",
+        "answer": "MM(DU) offers over 12 hostels for boys and girls with AC and Non-AC options, 24x7 security, WiFi, gym, laundry, and mess. See https://www.mmumullana.org/campus-life/hostel/ for details."
+    },
+    {
+        "intent": "scholarship|financial aid|fee concession|grant|fellowship",
+        "answer": "MM(DU) provides merit-based scholarships and government scholarships. Details are at https://www.mmumullana.org/admissions/scholarships/"
+    },
+    {
+        "intent": "placement|jobs|career|recruitment|internship",
+        "answer": "MM(DU) has a proactive placement cell. Top recruiters include Infosys, Wipro, TCS, Capgemini, Amazon, Reliance, HDFC, etc. Placement record is 90%+, with the highest package above ₹40 LPA."
+    },
+    {
+        "intent": "library|books|study material|ebook|resource",
+        "answer": "The Central Library at MM(DU) offers 1,54,000+ books, digital library, e-journals, and study spaces. Open from 9AM to 12 midnight on all working days."
+    },
+    {
+        "intent": "transport|bus|shuttle|commute",
+        "answer": "MM(DU) provides buses to Ambala, Yamunanagar, Kurukshetra, Karnal, Panchkula, Saharanpur and surrounding areas. Visit https://www.mmumullana.org/campus-life/transport/"
+    },
+    {
+        "intent": "attendance|rules|regulations|discipline|dress code",
+        "answer": "Minimum 75% attendance is compulsory at MM(DU). Dress code is semi-formal for most courses and uniforms are mandatory in medical, dental, and some professional programs."
+    },
+    {
+        "intent": "exam|test|results|assessment|grades",
+        "answer": "Exams are held at the end of each semester. Results are published on the student portal: https://student.mmumullana.org"
+    },
+    {
+        "intent": "facilities|canteen|cafeteria|sports|gym|medical",
+        "answer": "MM(DU) offers multi-cuisine food courts, multiple cafeterias, supermarket, salon, gym, hospital, swimming pool, sports complex, and medical centre within campus."
+    },
+    {
+        "intent": "ragging|anti-ragging|disciplinary action|complaint",
+        "answer": "Ragging is strictly banned. Anti-ragging committee, 24x7 helpline, and strict regulations ensure safety: https://www.mmumullana.org/anti-ragging/"
+    },
+    {
+        "intent": "syllabus|curriculum|course structure|topics",
+        "answer": "Course curriculum and syllabus for each program are available at https://www.mmumullana.org/academics/curriculum/"
+    },
+    {
+        "intent": "extracurricular|clubs|societies|events|activities",
+        "answer": "Students can join various clubs like Dance, Drama, Music, Tech, Literary, NSS, NCC, Robotics, and more. Annual fests and events include MOMENTS, PROUD TO BE MMITIAN, etc."
+    },
+    {
+        "intent": "faculty|teachers|professors|staff",
+        "answer": "MM(DU) has over 1000+ faculty members who are highly qualified and experienced. Faculty details are available in department sections on the website."
+    },
+    {
+        "intent": "application status|tracking|confirmation",
+        "answer": "Track your MM(DU) application status at https://admission.mmumullana.org using your email/mobile."
+    },
+    {
+        "intent": "login|password|portal access|online services",
+        "answer": "Use your registered credentials for login at https://student.mmumullana.org. If problems occur, use 'Forgot Password' or contact support at info@mmumullana.org."
+    },
+    {
+        "intent": "location|address|where|campus",
+        "answer": "MM(DU) is located at MM University Road, Mullana, Ambala, Haryana - 133207. GPS: https://goo.gl/maps/3Lu3zA7QKQp2"
+    },
+    {
+        "intent": "ranking|accreditation|NAAC|approval",
+        "answer": "MM(DU) is NAAC A+ accredited, UGC approved, recognized by AICTE, DCI, MCI, PCI, BCI, and holds top national and international rankings."
+    },
+    {
+        "intent": "international|exchange|foreign students|study abroad",
+        "answer": "MM(DU) admits students from over 32 countries. International admissions, exchange programs and global partnerships are available. Details: https://www.mmumullana.org/international-admissions/"
+    },
+    {
+        "intent": "wifi|internet|technology|computer lab",
+        "answer": "Campus is fully Wi-Fi enabled. There are multiple computer labs with latest hardware and student access throughout the year."
+    },
+    {
+        "intent": "hospital|medical|health care|clinic",
+        "answer": "MM(DU) has its own super-speciality hospital providing free and paid medical services to students and staff. Emergency services are available 24x7."
+    },
+    {
+        "intent": "hostel fees|accommodation charges|mess charges",
+        "answer": "Hostel Fee is approximately ₹70,000/year for Non-AC and ₹1,10,000/year for AC rooms. Mess charge is included. Check https://www.mmumullana.org/campus-life/hostel/ for latest."
+    }
+]
